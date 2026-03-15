@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+<style>
+#chat-container{
+position: fixed;
+bottom: 20px;
+right: 20px;
+z-index: 9999;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="chat-container"></div>
+
+<script type="module">
+
+import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+createChat({
+  webhookUrl: 'https://n8n.srv1467165.hstgr.cloud/webhook/b21d22e4-981b-48f3-8ddf-ea9c13af518c/chat',
+  target: '#chat-container',
+  mode: 'window'
+});
+
+</script>
+
+</body>
+</html>
